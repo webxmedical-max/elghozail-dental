@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://elghozail-dental.webxmed.ma/sitemap.xml
